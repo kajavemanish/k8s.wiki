@@ -1,3 +1,1 @@
-'''
-create namespace
-'''
+CREATE NAMESPACE
