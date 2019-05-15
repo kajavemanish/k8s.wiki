@@ -1,1 +1,1 @@
-CREATE NAMESPACE
+Check Wiki Pages
