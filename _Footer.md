@@ -119,7 +119,9 @@ current-context: manish
 Pack Config for gitlab / CI:
 '''sh
 
-cat manish-config.yaml | base64 | pbcopy
+cat manish-config.yaml | base64 
+cat manish-config.yaml | base64 >> text.txt
+cat text.txt 
 '''
 
 
