@@ -1,6 +1,6 @@
 ''' sh 
 
-kubectl create namespace manish    --- manish is namespace
+kubectl create namespace manish    --- manish is namespace name
 
 '''
 
